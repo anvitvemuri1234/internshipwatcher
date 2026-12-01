@@ -9272,8 +9272,8 @@
     "url": "https://go.vansh.nyc/1nq"
   },
   "go.vansh.nyc/1nr": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1nr"
+    "title": "UX Engineer Intern",
+    "url": "https://go.vansh.nyc/1Nr"
   },
   "go.vansh.nyc/1ns": {
     "title": "Systems Integration and Software Engineer Intern",
@@ -10776,11 +10776,11 @@
     "url": "https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7"
   },
   "jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac": {
-    "title": "Research Intern, Continual Adaptation for Robotics",
+    "title": "Robotics Intern, Continual Adaptation for Robotics",
     "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac"
   },
   "jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e": {
-    "title": "Research Intern, Spatial Intelligence for Robotics",
+    "title": "Robotics Intern, Spatial Intelligence for Robotics",
     "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e"
   },
   "jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7": {
@@ -10824,7 +10824,7 @@
     "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3"
   },
   "jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd": {
-    "title": "Robotics Research Intern, Manipulation",
+    "title": "Robotics Intern, Manipulation",
     "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd"
   },
   "jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0": {
@@ -12790,5 +12790,41 @@
   "boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002": {
     "title": "Intern, Program Management - Civil Rights Memorial Center (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557078228": {
+    "title": "UX Engineer Intern",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228"
+  },
+  "jobs.ashbyhq.com/tacit/9d8cf04c-4033-40ff-9af4-91dd8e4f02c6": {
+    "title": "Antenna Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/tacit/9d8cf04c-4033-40ff-9af4-91dd8e4f02c6"
+  },
+  "jobs.lever.co/evr/e8a7d435-ec4b-4257-831b-e89133ebc1a3": {
+    "title": "January 2027 Geotechnical/Geological Engineering Co-op",
+    "url": "https://jobs.lever.co/evr/e8a7d435-ec4b-4257-831b-e89133ebc1a3"
+  },
+  "jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7": {
+    "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
+    "url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7"
+  },
+  "job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101": {
+    "title": "Simulation Engineer Intern - Casting Specialist - Summer 2027",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101"
+  },
+  "job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043646101": {
+    "title": "Simulation Engineer Intern – CFD - Summer 2027",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043646101"
+  },
+  "job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101": {
+    "title": "Simulation Engineer Intern – Explicit FEA - Summer 2027",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101"
+  },
+  "job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101": {
+    "title": "Simulation Engineer Intern – FEA - Summer 2027",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101"
+  },
+  "job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101": {
+    "title": "Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027",
+    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101"
   }
 }
