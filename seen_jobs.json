@@ -9212,8 +9212,8 @@
     "url": "https://go.vansh.nyc/1mq"
   },
   "go.vansh.nyc/1mu": {
-    "title": "Analyst Intern, Core Platforms",
-    "url": "https://go.vansh.nyc/1mu"
+    "title": "Advanced Controls Intern, Automated Vehicle Diagnostics",
+    "url": "https://go.vansh.nyc/1MU"
   },
   "go.vansh.nyc/1mv": {
     "title": "Systems Engineer Intern",
@@ -10892,7 +10892,7 @@
     "url": "https://job-boards.greenhouse.io/relaypro/jobs/8214334"
   },
   "boards.greenhouse.io/relaypro/jobs/8245644": {
-    "title": "Value Engineering Intern (Spring Semester 2027)",
+    "title": "Value Engineering Intern (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/relaypro/jobs/8245644"
   },
   "jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85": {
@@ -11476,7 +11476,7 @@
     "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009"
   },
   "boards.greenhouse.io/pacificfusion/jobs/4505980009": {
-    "title": "Summer 2027 Structural Analysis Engineer Internship",
+    "title": "Summer 2027 Structures & Tooling Engineering Internship",
     "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009"
   },
   "boards.greenhouse.io/pacificfusion/jobs/4505556009": {
@@ -11672,7 +11672,7 @@
     "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4740145005"
   },
   "boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005": {
-    "title": "Hardware Lab Engineer Intern",
+    "title": "Hardware Lab Engineer Intern (Co-Op, Spring or Fall only)",
     "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005"
   },
   "boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005": {
@@ -12758,5 +12758,37 @@
   "geaerospace.wd5.myworkdayjobs.com/en-us/ge_externalsite/job/pomigliano-darco/internship---combustor-manufacturing-engineer_r5043801-1": {
     "title": "Internship - Combustor Manufacturing Engineer",
     "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Pomigliano-DArco/Internship---Combustor-Manufacturing-Engineer_R5043801-1"
+  },
+  "jobs.paccar.com/job/mount-vernon-summer-internship-2027-electrical-validation-engineer-wa-98273-9671/1461904033": {
+    "title": "Electrical Validation Engineering Intern",
+    "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors"
+  },
+  "jobs.paccar.com/job/mount-vernon-summer-internship-2027-advanced-controls-automated-vehicle-diagnostics-intern-1-wa-98273-9671/1461903933": {
+    "title": "Advanced Controls Automated Vehicle Diagnostics Intern 1",
+    "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors"
+  },
+  "jobs.paccar.com/job/mount-vernon-summer-internship-2027-advanced-controls-automated-vehicle-diagnostics-wa-98273-9671/1461903833": {
+    "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+    "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors"
+  },
+  "ngc.wd1.myworkdayjobs.com/en-us/northrop_grumman_external_site/job/united-states-california-goleta/xmlname-2027-manufacturing-engineer-intern--goleta-ca_r10262414": {
+    "title": "2027 Manufacturing Engineer Intern- Goleta CA",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414"
+  },
+  "geaerospace.wd5.myworkdayjobs.com/en-us/ge_externalsite/job/jacksonville/high-school-manufacturing-co-op---path-to-full-time-hire_r5043917-1": {
+    "title": "High School Manufacturing Co-op – Path to Full-Time Hire",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/High-School-Manufacturing-Co-op---Path-to-Full-Time-Hire_R5043917-1"
+  },
+  "generalmotors.wd5.myworkdayjobs.com/en-us/careers_gm/job/warren-michigan-united-states-of-america/xmlname-2027-summer-intern---research-and-development---driving-simulation--automated-driving-enabled-vehicles_jr-202621733": {
+    "title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733"
+  },
+  "leidos.wd5.myworkdayjobs.com/en-us/external/job/huntsville-al/mechanical-design-intern_r-00197572": {
+    "title": "Mechanical Design Intern",
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Design-Intern_R-00197572"
+  },
+  "boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002": {
+    "title": "Intern, Program Management - Civil Rights Memorial Center (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002"
   }
 }
