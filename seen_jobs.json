@@ -10721,11 +10721,11 @@
   },
   "boards.greenhouse.io/vardaspace/jobs/8010632003": {
     "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003"
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003"
   },
   "boards.greenhouse.io/vardaspace/jobs/8010166003": {
     "title": "Manufacturing Engineering Internship - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003"
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003"
   },
   "boards.greenhouse.io/vardaspace/jobs/8010169003": {
     "title": "Propulsion Engineering Internship - Summer 2027",
@@ -10741,7 +10741,7 @@
   },
   "boards.greenhouse.io/vardaspace/jobs/8010170003": {
     "title": "Vehicle Integration & Test Internship - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003"
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003"
   },
   "boards.greenhouse.io/astranis/jobs/4718206006": {
     "title": "Automation & Controls Engineering Intern (Summer 2027)",
@@ -13698,5 +13698,13 @@
   "jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a": {
     "title": "Mechanical Engineer Intern, Design & Validation",
     "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a"
+  },
+  "cranecompany.wd5.myworkdayjobs.com/careers/job/burbank-california/test-engineering-intern--electrical-test-_jr103012": {
+    "title": "Test Engineer Intern - Electrical Test",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012"
+  },
+  "jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70": {
+    "title": "GTM Engineer Intern (Summer 2027)",
+    "url": "https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70"
   }
 }
